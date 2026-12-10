@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/msunil06/LeetCode-Problems/tree/master/0168-excel-sheet-column-title) |
+| [0258-add-digits](https://github.com/msunil06/LeetCode-Problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/msunil06/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/msunil06/LeetCode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/msunil06/LeetCode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/msunil06/LeetCode-Problems/tree/master/0258-add-digits) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/msunil06/LeetCode-Problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/msunil06/LeetCode-Problems/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/msunil06/LeetCode-Problems/tree/master/2295-replace-elements-in-an-array) |
@@ -374,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/msunil06/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/msunil06/LeetCode-Problems/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
