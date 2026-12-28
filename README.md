@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/msunil06/LeetCode-Problems/tree/master/3886-sum-of-sortable-integers) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/msunil06/LeetCode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/msunil06/LeetCode-Problems/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/msunil06/LeetCode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/msunil06/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/msunil06/LeetCode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/msunil06/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/msunil06/LeetCode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
